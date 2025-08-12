@@ -1,59 +1,40 @@
-# PipesappTs
+<div style="display: flex; justify-content: space-between; align-items:center;">
+  <p align="center">
+    <a href="https://www.angular.io/" target="blank">
+      <img src="https://angular.io/assets/images/logos/angular/angular.svg" width="200" alt="Angular Logo"/>
+    </a>
+  </p>
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.1.
+  <p align="center">
+    <a href="https://www.typescriptlang.org/" target="blank">
+      <img src="public/typescript.svg" width="200" alt="TypeScript Logo"/>
+    </a>
+  </p>
+</div>
 
-## Development server
+# PipesApp-TS
 
-To start a local development server, run:
+Aplicación creada con [TailwindCSS](https://tailwindcss.com/), [DaisyUI](https://daisyui.com/) y [TipeScript](https://www.typescriptlang.org), la cual sirve para explicar el funcionamiento de los pipes incluidos en Angular, así como algunos pipe personalizados.
 
-```bash
-ng serve
-```
+Los pipes son aplicados de diferentes maneras, ya sean fechas, números, cambiar a diferentes idiomas, pipes poco comunes y algunos personalizados (filtrar, sortear).
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Algunos conceptos utilizados para la generación de ésta App, son:
 
-## Code scaffolding
+|  Conscepto  | Concepto  |
+|  -------------  |  -------------  |
+|  1. DatePipe.  |  11. KeyValuePipe.  |
+|  2. UpperCasePipe.  |  12. SlicePipe.  |
+|  3. LowerCasePipe.  |  13. AsyncPipe.  |
+|  4. TitleCasePipe.  |  14. Configuraciones de internacionalización de Pipes y Aplicación.  |
+|  5. CurrencyPipe.  |  15. Pipes para transformar strings.  |
+|  6. DecimalPipe.  |  16. Pipes dentro de propiedades computadas.  |
+|  7. PercentPipe.  |  17. Pipes para filtrar arreglos.  |
+|  8. i18nPluralPipe.  |  18. Pipes para ordenar arreglos.  |
+|  9. i18nSelectPipe.  |  19. Y más.  |
+|  10. JsonPipe.  |   |
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Este proyecto fue generado con [Angular CLI](https://github.com/angular/angular-cli) versión 20.1.1.
 
-```bash
-ng generate component component-name
-```
+## Servidor de Desarrollo
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Ejecuta `ng serve` para generar un servidor de desarrollo. Navega a `http://localhost:4200/`. La aplicación se recargará automáticamente si cambia alguno de los archivos de origen.
